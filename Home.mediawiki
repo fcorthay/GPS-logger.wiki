@@ -13,6 +13,10 @@ Start the service:
 Open a web browser and navigate to the URL <code>serverName:11123/test?latitude=45.0&longitude=10.0&time=2024-06-11T12:00:00.000Z&speed=10.0</code>.
 with this, a file <code>test.log</code> will be updated with the information provided on the URL.
 
+The URL path <code>test</code> specifies the device.
+The further parameters correspond to the device's GPS coordinates and other information.
+Parameters <code>latitude</code> and <code>longitude</code> are mandatory to follow a device.
+
 If the gateway of the server is other than <code>192.168.1.1</code>, update the <code>GATEWAY</code> constant accordingly.
 This is used by the script finding its machine's IP address.
 

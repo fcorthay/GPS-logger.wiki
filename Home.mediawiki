@@ -24,3 +24,11 @@ This is used by the script finding its machine's IP address.
 
 The device provides its information by navigating to the service's URL.
 As an example, the Androïd app [https://gpslogger.app/ GPSLogger] can be setup to log to a custom URL such as <code>serverName:11123/deviceName?latitude=%LAT&longitude=%LON&time=%TIME&speed=%SPD</code>.
+
+= Location plot =
+
+Plotting a device's movement requires [https://numpy.org/ NumPy] and [https://matplotlib.org/ Matplotlib].
+Install them :
+ pip3 install numpy
+ pip3 install matplotlib
+
